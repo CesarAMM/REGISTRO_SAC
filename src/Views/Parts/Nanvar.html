@@ -1,0 +1,29 @@
+<nav class="navbar navbar-expand-md navbar-dark fixed-top bg-gradient-dark-red">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/Main">
+    <img src="../Img/Unisuper.png" width="150" height="40" class="m-0 p-0">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+      <ul class="navbar-nav me-auto mb-2 mb-md-0">
+      </ul>
+      <ul class="d-flex mb-2 mb-md-0">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" id="dropdown06" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fas fa-user"></i>
+            <%=user%>
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="dropdown06">
+            <li><a class="dropdown-item" href="/Registro"><i class="fa fa-edit"></i>Registro de Casos</a></li>
+            <li><a class="dropdown-item" href="/Consulta"> <i class="fa fa-search"></i> Consulta de Casos</a></li>
+            <li><a class="dropdown-item" href="/Mantenimiento"><i class="fa fa-toolbox"></i> Mantenimiento</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-danger" href="/"><i class="fas fa-door-open"></i>Salir</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,54 @@
+.bg-index{
+    background: #ffee00;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #080bc0, #ffee00);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #ffee00, #080bc0); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+
+
+
+body {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+  
+html {
+  height: -webkit-fill-available;
+}
+  
+main {
+  display: flex;
+  flex-wrap: nowrap;
+  height: 100vh;
+  height: -webkit-fill-available;
+  max-height: 100vh;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.bg-gradient-dark-red{
+  background: #010054;
+  background: -webkit-linear-gradient(to right, #005abb, #003874, #010054);  
+  background: linear-gradient(to right, #005abb, #003874, #010054); 
+}
+
+
+.contenedor{
+	width: auto;
+	height: 500px;
+	margin:  auto;
+	background: #fff;
+	overflow: auto;
+	border-radius: 4px;
+}
+
+
+/* Scroll Personalizado */
+.contenedor::-webkit-scrollbar {
+	width: 7px;
+}
+.contenedor::-webkit-scrollbar-thumb {
+	background: #ff9d00;
+	border-radius: 5px;
+}

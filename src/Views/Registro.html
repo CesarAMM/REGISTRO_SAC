@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%-include ('Parts/head.html') %>
+</head>
+<body class="bg-light pt-5">
+    <%-include ('Parts/Nanvar.html') %>
+    <%-include ('Parts/header.html') %>
+    <div class="container">
+        <small class="fw-bold">Datod del Cliente</small>
+        <hr class="p-0 m-0">
+        <form id="Registro_Caso" class="pt-2">
+            <div class="row g-2">
+                <div class="col-sm-2">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-phone display-8"></i>
+                        </span>
+                        <input type="text" id="InputTelefono" class="form-control form-control-sm" maxlength="8" placeholder="Telefono" aria-label="Telefono">
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-user display-8"></i>
+                        </span>
+                        <input type="text" id="InputNombre" class="form-control form-control-sm"  placeholder="Nombre Cliente" aria-label="Nombre Cliente">
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-envelope display-8"></i>
+                        </span>
+                        <input type="email" id="InputCorreo" class="form-control form-control-sm"  placeholder="Correo" aria-label="Correo">
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-file-invoice"></i>
+                        </span>
+                        <input type="text" id="InputDpi" class="form-control form-control-sm"  placeholder="No. Orden" aria-label="DPI">
+                    </div>
+                </div>
+            </div>
+            <div class="row g-2">
+                <div class="col-sm-6">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-map-marked display-8"></i>
+                        </span>
+                        <input type="text" id="InputDirrecion" class="form-control form-control-sm"  placeholder="Dirección" aria-label="Dirección">
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-file-invoice display-8"></i>
+                        </span>
+                        <input type="text" id="InputFactura" class="form-control form-control-sm"  placeholder="Factura" aria-label="Factura">
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text" id="basic-addon1">
+                            <i class="fa fa-calendar-alt display-8"></i>
+                        </span>
+                        <input type="date" id="InputFecha" class="form-control form-control-sm"  placeholder="Fecha" aria-label="Fecha">
+                    </div>
+                </div>
+            </div>
+            <small class="fw-bold">Descripcion del Problema</small>
+            <hr class="p-0 m-0">
+            <div class="row g-2">
+                <div class="col-sm-3">
+                    <small>Tipo</small>
+                    <select id="inputTipo" class="form-control chosen-js">
+                        <option value="0">--Seleccione--</option>
+                        <option value="1">Tienda</option>
+                        <option value="2">Ecommerce</option>
+                    </select>
+                </div>
+                <div class="col-sm-3">
+                    <small>Tienda</small>
+                    <select id="InputTienda" class="form-control chosen-js"></select>
+                </div>
+                <div class="col-sm-3">
+                    <small>Caso General*</small>
+                    <select id="InputCasoGeneral" class="form-control chosen-js" onchange="CasoEspecifico()"></select>
+                </div>
+                <div class="col-sm-3">
+                    <small>Caso Específico*</small>
+                    <select id="InputCasoEspecifico" class="form-control chosen-js"></select>
+                </div>
+            </div>
+            <div class="row g-2 pt-3">
+                <div class="col-sm-6">
+                    <div class="input-group mb-3">
+                        <span class="input-group-text">
+                            <i class="fa fa-comments"></i>
+                        </span>
+                        <textarea rows="4" id="InputComentario" class="form-control" placeholder="Descripción del Caso" aria-label="Descripción del Caso"></textarea>
+                    </div>
+                </div>
+                <div class="col-sm-6">
+                    <div class="row g-4">
+                        <div class="col-sm-12">
+                            <small>Tipificacion</small>
+                            <select id="InputTipificacion" class="form-control chosen-js"></select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-12 pt-2">
+                            <small>Origen del Caso</small>
+                            <select id="InputOrigen" class="form-control chosen-js"></select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+        <hr>
+        <div class="row">
+            <div class="col-sm-3 pt-0">
+                <button type="button" class="btn btn-outline-primary btn-block" id="Grabar_Caso"><i class="fas fa-save"></i>  Grabar Caso</button>
+            </div>
+        </div>
+    </div>
+    <div style="position: fixed; min-height: 0px; bottom: 1%; right: 1%;" class="w-25" id="divNotificaciones"></div>
+    <%-include ('Parts/Scrips.html') %>
+    <script src="js/Registro.js"></script>
+</body>
+<%-include ('Parts/Footer.html') %>
+</html>
