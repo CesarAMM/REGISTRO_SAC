@@ -3,6 +3,7 @@ const router = express.Router();
 const sql = require('mssql');
 const dbConnection = require('../config/conexion');
 const coreo = require('../config/emall');
+const db = require('../db/database.js')
 
 
 router.get('/Consulta', (req, res) => {
